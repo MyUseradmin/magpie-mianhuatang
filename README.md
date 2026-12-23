@@ -14,7 +14,7 @@ Magpie 的棉花糖（`https://mianhuatangai.com`）供应商插件，使用 Ope
 ## 安装
 
 ```powershell
-magpie plugin add D:\Codex\magpie-mianhuatang
+magpie plugin add github:MyUseradmin/magpie-mianhuatang
 ```
 
 ## 登录方式
