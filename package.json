@@ -1,0 +1,41 @@
+{
+  "name": "magpie-mianhuatang",
+  "version": "0.2.2",
+  "description": "Magpie provider plugin for Mianhuatang: OpenAI-compatible chat, direct username/password and browser sign-in, automatic API key creation, multiple API keys and daily check-in.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check index.mjs && node --check src/client.mjs && node --check src/models.mjs && node --check src/web-session.mjs && node --check src/browser-login.mjs && node --check test/index.test.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "mianhuatang",
+    "openai-compatible",
+    "checkin",
+    "api-key"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "magpie": {
+    "name": "棉花糖",
+    "icon": "https://mianhuatangai.com/mianhuatang-logo.svg",
+    "maxConcurrency": 4,
+    "maxAccounts": 16,
+    "options": {},
+    "summary": {
+      "zh": "接入棉花糖 OpenAI 兼容接口。支持账号密码直连登录、网页登录、自动复用或创建 API Key、为同一账号新建额外 Key、重复添加多个 API Key、动态模型目录、账户余额和每日自动签到。",
+      "en": "Mianhuatang provider with direct username/password and browser sign-in, automatic API key reuse/creation, additional and manual multi-key support, dynamic models, balance and daily check-in."
+    }
+  }
+}
+
